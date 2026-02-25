@@ -1,0 +1,25 @@
+{
+  "agents": {
+    "support_coordinator": {
+      "agent_id": "699f02e4aa1e0d47921de924",
+      "name": "Support Coordinator",
+      "type": "manager"
+    },
+    "knowledge_base_agent": {
+      "agent_id": "699f02b6663a82c0405ec941",
+      "name": "Knowledge Base Agent",
+      "type": "sub-agent",
+      "has_knowledge_base": true,
+      "rag_id": "699f02a6a098de59fa4002b8"
+    },
+    "ticket_creation_agent": {
+      "agent_id": "699f02d0f2b62a5079542ecd",
+      "name": "Ticket Creation Agent",
+      "type": "sub-agent"
+    }
+  },
+  "knowledge_base": {
+    "rag_id": "699f02a6a098de59fa4002b8",
+    "name": "SupportDesk Knowledge Base"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "agent_name": "Support Coordinator",
+  "agent_id": "699f02e4aa1e0d47921de924",
+  "description": "Coordinates support workflow -- routes customer queries to the knowledge base agent for answers and to the ticket agent for escalation. Aggregates responses and manages conversation flow.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "message": "string",
+    "action_taken": "string",
+    "ticket_info": "string",
+    "sources": [
+      "string"
+    ]
+  },
+  "example_response": {
+    "message": "The response message to display to the customer",
+    "action_taken": "What action was performed",
+    "ticket_info": "sample",
+    "sources": [
+      "sample string"
+    ]
+  }
+}

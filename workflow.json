@@ -1,0 +1,55 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Customer Query",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "manager_agent",
+      "type": "Agent",
+      "label": "Support Coordinator",
+      "nodeCategory": "agent",
+      "agent_id": "699f02e4aa1e0d47921de924"
+    },
+    {
+      "id": "kb_agent",
+      "type": "Agent",
+      "label": "Knowledge Base Agent",
+      "nodeCategory": "agent",
+      "agent_id": "699f02b6663a82c0405ec941"
+    },
+    {
+      "id": "ticket_agent",
+      "type": "Agent",
+      "label": "Ticket Creation Agent",
+      "nodeCategory": "agent",
+      "agent_id": "699f02d0f2b62a5079542ecd"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Support Response",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "manager_agent"
+    },
+    {
+      "source": "manager_agent",
+      "target": "kb_agent"
+    },
+    {
+      "source": "manager_agent",
+      "target": "ticket_agent"
+    },
+    {
+      "source": "manager_agent",
+      "target": "output_node"
+    }
+  ]
+}
